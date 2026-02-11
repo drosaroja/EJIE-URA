@@ -1,0 +1,14 @@
+
+|                         |                                                                                                                                                                       |     |
+| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| Invesflow               | Cliente Web de Tramitación del módulo de Gestión de Expedientes que utilizarán los usuarios tramitadores de un organismo para realizar procedimientos administrativos |     |
+| URA                     | Uraren euskal agentzia/Agencia vasca del agua                                                                                                                         |     |
+| EJIE                    | Eusko Jaurlaritzaren Informatika Elkartea/Sociedad Informática del Gobierno Vasco                                                                                     |     |
+| W63J                    | Tramitador de Expedientes de URA                                                                                                                                      |     |
+| AA61T                   | Middleware de Tramitación electrónica de URA                                                                                                                          |     |
+| Invesflow               | Cliente Web de Tramitación del módulo de Gestión de Expedientes que utilizarán los usuarios tramitadores de un organismo para realizar procedimientos administrativos |     |
+| PLATEA                  |                                                                                                                                                                       |     |
+| PIF                     |                                                                                                                                                                       |     |
+| Dokusi                  |                                                                                                                                                                       |     |
+| Cliente de Etramitacion |                                                                                                                                                                       |     |
+|                         |                                                                                                                                                                       |     |
